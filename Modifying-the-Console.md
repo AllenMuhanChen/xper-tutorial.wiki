@@ -3,3 +3,5 @@
 
 * If you want to change what is drawn on the main console screen (where the eye locations are drawn), create a new class to extend **org.xper.classic.TrialExperimentConsoleRenderer**. (Example: org.xper.allen.console.SaccadeExperimentConsoleRenderer)
     * Your new class will need a new drawCanvas() that calls the methods to draw the new elements to your console. 
+    * Your new class will also need a messageHandler as a dependency (this can be the same new messageHandler in bullet point #1). 
+
