@@ -1,2 +1,2 @@
 * If you want to add information that the console receives: create a new class to implement **org.xper.console.ExperimentMessageHandler**. Example: org.xper.console.ExperimentMessageHandler
-* * The console reads data from behmsg. Depending on what you need to do, you might need to create a new message class. For example, I created org.xper.allen.console.SaccadeTargetMessage to draw on the console the location of a target. 
+ * The console reads data from behmsg. Depending on what you need to do, you might need to create a new message class. For example, I created org.xper.allen.console.SaccadeTargetMessage to draw on the console the location of a target. 
