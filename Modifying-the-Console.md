@@ -5,7 +5,7 @@
     * Your new class will need a new drawCanvas() that calls the methods to draw the new elements to your console. 
     * Your new class will also need a ExperimentMessageHandler as a dependency (this can be the same new ExperimentMessageHandler in bullet point #1). 
 
-* If you want to change what trialStatistics are shown, you need to change what trial statistics are written to behmsg and allow the console to handle those new behmsgs. The console reads off and outputs whatever is in the "TrialStatistics" type messages in behmsg. 
+* If you want to change what trialStatistics are shown, there are many things you need to do. 1: change what trial statistics are written to behmsg. 2: allow the console to handle those new behmsgs, and 3: Change the GUI of the Console itself. 
     * To do this, you must first create a new TrialStatistics class. You can extend **org.xper.classic.vo.TrialStatistics** or write your own. This is this class that holds the statistics information, so put what new statistics you want in this class. Make sure the statistics have getters and setters.  
     * For your console to be able to receive your NewTrialStatistics, it needs an updated "ExperimentMessageHandler". **org.xper.classic.TrialExperimentMessageHandler**. If you haven't made one already, extend org.xper.classic.TrialExperimentMessageHandler and inside you need to declare your NewTrialStatistics and update handleTrialStatistics(BehMsgEntry ent) to use that instead of TrialStatistics. 
     * Now that your NewTrialStatistics can be received and handled by the console you actually need to update the stored values within NewTrialStatistics at the appropriate times in the experiment and send them off to the console. 
