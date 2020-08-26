@@ -1,4 +1,4 @@
-1. Write a new Message class that will be serialized into the actual behmsg xml. See org.xper.classic.vo.SlideEvent for a template 
+1. If your new message will have Xml, write a new Message class that will be serialized into the actual behmsg xml. See org.xper.classic.vo.SlideEvent for a template 
 2. Write a new EventUtil by extending org.xper.util.EventUtil. 
 3. Write a new MessageDispatcher by extending org.xper.classic.TrialExperimentMessageDispatcher 
 4. Optionally, have your MessageDispatcher implement a new EventListener interface for your new Message if your message doesn't implement any of the other EventListeners. The EventListener specifies the methods that instantiate the message object you created in step 1 and sends them to the database. Therefore, if you are creating a novel message, you should create a new EventListener, but if you are simply modifying an existing Message, you should implement the interface for that existing message. 
