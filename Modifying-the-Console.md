@@ -6,7 +6,7 @@
     * Your new class will also need a ExperimentMessageHandler as a dependency (this can be the same new ExperimentMessageHandler in bullet point #1). 
 
 * If you want to change what trialStatistics are shown, there are many things you need to do. 1: change what trial statistics are written to behmsg. 2: allow the console to handle those new behmsgs, and 3: Change the GUI of the Console itself. 
-    * To do this, you must first create a new TrialStatistics class. You can extend **org.xper.classic.vo.TrialStatistics** or write your own. This is this class that holds the statistics information, so put what new statistics you want in this class. Make sure the statistics have getters and setters.  
+    * To do this, you must first create a new TrialStatistics class. You can base it off of **org.xper.classic.vo.TrialStatistics**. This is this class that holds the statistics information, so put what new statistics you want in this class. Make sure the statistics have getters and setters.  
     * For your console to be able to receive your NewTrialStatistics, it needs an updated "ExperimentMessageHandler". **org.xper.classic.TrialExperimentMessageHandler**. If you haven't made one already, extend org.xper.classic.TrialExperimentMessageHandler and inside you need to declare your NewTrialStatistics and update handleTrialStatistics(BehMsgEntry ent) to use that instead of TrialStatistics. 
     * Now that your NewTrialStatistics can be received and handled by the console you actually need to update the stored values within NewTrialStatistics at the appropriate times in the experiment and send them off to the console. 
     * To send information to the MessageHandler, you need a new ExperimentMessageDispatcher. You can extend **org.xper.classic.TrialExperimentMessageDispatcher**    
@@ -16,4 +16,4 @@
     * To get your experiment to send the trial statistics to the console, you need to call your new "fire...Event" methods in your experimental code itself. (i.e, within your version of **org.xper.util.TrialExperimentUtil**)
     * To change the GUI of the console, make a new **org.xper.console.ExperimentConsole**. It's easier to just copy and paste it, without extending and make your changes. 
     * You will also need to extend **org.xper.console.ExperimentConsoleModel**, changing over some of its dependencies to your new classes. 
-
+    * Finally you need to check your config file and change all of the declarations as well as make sure the classes you created via extension 
