@@ -6,7 +6,7 @@
     * Your new class will also need a ExperimentMessageHandler as a dependency (this can be the same new ExperimentMessageHandler in bullet point #1). 
 
 * If you want to change what trialStatistics are shown, you need to change what trial statistics are written to behmsg. The console reads off and outputs whatever is in the "TrialStatistics" type messages in behmsg. 
-    * To do this, you must first create a new TrialStatistics class. You can extend **org.xper.classic.vo.TrialStatistics** or write your own 
+    * To do this, you must first create a new TrialStatistics class. You can extend **org.xper.classic.vo.TrialStatistics** or write your own. This is this class that holds the statistics information, so put what new statistics you want in this class. Make sure the statistics have getters and setters.  
     * You also need a new ExperimentMessageDispatcher. You can extend **org.xper.classic.TrialExperimentMessageDispatcher**
     * In the new ExperimentMessageDispatcher, you will want to declare your NewTrialStatistics and override the TrialStop() method to enqueue your NewTrialStatistics.
     * Now that your NewTrialStatistics can be received by the console whenever there is a trialStop(), you actually need to update the stored values within NewTrialStatistics at the appropriate times in the experiment. 
