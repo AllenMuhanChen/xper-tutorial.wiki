@@ -1,0 +1,1 @@
+The eyeWinSize that is specified radius of the window, in degrees. 
