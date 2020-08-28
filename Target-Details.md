@@ -1,1 +1,1 @@
-The eyeWinSize that is specified radius of the window, in degrees. 
+The eyeWinSize that is specified is radius of the window, in degrees. 
