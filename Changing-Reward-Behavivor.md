@@ -1,0 +1,1 @@
+Reward is controlled by **org.xper.classic.JuiceController**. When you make your own version, make sure it's 
