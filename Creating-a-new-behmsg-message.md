@@ -2,3 +2,4 @@
 2. Write a new EventUtil  (org.xper.util.EventUtil). 
 3. Write a new MessageDispatcher by extending org.xper.classic.TrialExperimentMessageDispatcher (you need to extend to gain access to enqueue method)
 4. Optionally, have your MessageDispatcher implement a new EventListener interface for your new Message if your message doesn't implement any of the other EventListeners. The EventListener specifies the methods that instantiate the message object you created in step 1 and sends them to the database. Therefore, if you are creating a novel message, you should create a new EventListener, but if you are simply modifying an existing Message, you should implement the interface for that existing message. 
+5. Update your config class 
