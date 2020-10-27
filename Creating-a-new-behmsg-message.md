@@ -5,5 +5,5 @@
 5. Have your MessageDispatcher implement the new EventListener interface for your new Message if you created a new one. 
 6. Update Your NewExperimantState by adding a field include your new List<? extends NewEventListener>. Make sure it has getters and setters
 7. Update your config class:
-* create a method that returns a List<NewEventListener>. To your List<NewEventListener>, add Your NewMessageDispatcher casted to your NewEventListener
+* create a method that returns a List <NewEventListener>. To your List<NewEventListener>, add Your NewMessageDispatcher casted to your NewEventListener
 * in experimentState(), set the List<? extends NewEventListener> to the method in the bullet above
